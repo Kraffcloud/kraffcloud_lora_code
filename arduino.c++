@@ -15,18 +15,18 @@ SX1262 radio = new Module(LORA_NSS, LORA_DIO1, LORA_NRST, LORA_BUSY);
 U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0, /* reset=*/ U8X8_PIN_NONE);
 
 // Credenciales WiFi
-const char* ssid = "wifiName";
-const char* password = "wifiPassword";
+const char* ssid = "YOUR_WIFI_SSID";
+const char* password = "YOUR_WIFI_PASSWORD";
 
 // 👇 1. TU URL DE CLOUDFLARE (Reemplaza con el dominio exacto que te dio el túnel)
 // Asegúrate de que termine en /telemetry y NO lleve el puerto :4000
-const char* serverName = "serverURL";
+const char* serverName = "https://your-tunnel.trycloudflare.com/telemetry";
 
 // 👇 2. LA LLAVE OFICIAL DE SEGURIDAD
-const char* apiKey = "clientApiKey"; 
+const char* apiKey = "YOUR_SECRET_API_KEY"; 
 
 // 👇 3. EL IDENTIFICADOR DEL SENSOR
-const char* deviceUid = "NameDevice"; 
+const char* deviceUid = "YOUR_NAME_DEVICE"; 
 
 void setup() {
   Serial.begin(115200);

@@ -47,7 +47,7 @@ Before flashing the code to the ESP32, you must configure the credentials at the
 
 3. **Authentication and Device:**
    - const char* apiKey = "YOUR_SECRET_API_KEY"; 
-   - const char* deviceUid = "SENSOR_ID_01"; 
+   - const char* deviceUid = "YOUR_NAME_DEVICE"; 
 
 ---
 
